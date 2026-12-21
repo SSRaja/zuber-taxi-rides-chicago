@@ -34,7 +34,7 @@ Each line is one Saturday. Time of day matters more than weather, and the two ra
 
 ## What was added after the course project
 
-Section 5.5 (the chart above and the confidence intervals) was added later. Everything else is the project as submitted.
+Section 5.5 (the chart above and the confidence intervals) was added later. Everything else is the project as submitted. The charts use one common style, set in a cell after the imports. The numbers they show are unchanged.
 
 ## Limits
 
